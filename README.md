@@ -1,6 +1,6 @@
 # CITRUS-Game-Launcher-Linux
 
-View Release section to download launcher.
+View Releases section to download launcher.
 
 Currently no build released for linux distros(Ubuntu Linux, Debian, Arch Linux, etc.)- *.deb, *.dpkg, *.rpm, etc. and available soon. No need to install Proton and Wine to play games on Windows as it supports natively.
 
